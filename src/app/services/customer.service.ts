@@ -1,7 +1,7 @@
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { Customer } from '../interfaces/customer';
-import { Observable, Subject } from 'rxjs';
+import { Observable, of, Subject } from 'rxjs';
 import { Product } from '../interfaces/product';
 import { CartItem } from '../interfaces/cart-item';
 import { Order } from '../interfaces/order';
@@ -77,8 +77,12 @@ export class CustomerService {
   }
 
   getCartItems(): Observable<CartItem[]> {
+    const customerId = this.getCustomer().id;
+    if(!customerId) {
+      return of([]);
+    }
     return this.http.get<CartItem[]>(this.baseUrl.concat('/cart'), {
-      params: { "id": this.getCustomer().id },
+      params: { "id": customerId },
       headers: this.getCustomerHeaders()
     });
   }

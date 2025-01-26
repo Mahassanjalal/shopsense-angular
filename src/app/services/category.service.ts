@@ -13,6 +13,11 @@ export class CategoryService {
   constructor(private http: HttpClient) { }
 
   getHeaders(): HttpHeaders {
+    if(!localStorage.getItem("admin-jwt")) {
+      return new HttpHeaders({
+        'Authorization': 'Bearer ' + localStorage.getItem("seller-jwt")
+      });
+    }
     return new HttpHeaders({
       'Authorization': 'Bearer ' + localStorage.getItem("admin-jwt")
     })
