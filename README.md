@@ -1,6 +1,5 @@
 # ShopSense Angular Frontend
 
-### This is a part of my another project [Multi-Vendor eCommerce Solution with Spring, Angular and Flutter](https://github.com/hassanmahfuj/Multi-Vendor-eCommerce-Solution-with-Spring-Angular-Flutter). You will find the complete project overview there.
 
 ## Installation Guide
 
@@ -22,7 +21,7 @@ Before you begin, ensure that you have the following installed on your system:
 3. Run the following command to clone the GitHub repository:
 
 ```
-git clone https://github.com/hassanmahfuj/ShopSense-Angular.git
+git clone https://github.com/mrhassankhan/shop-frontend.git
 ```
 
 ## Step 2: Install Node.js and npm
