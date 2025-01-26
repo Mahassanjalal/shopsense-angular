@@ -1,4 +1,4 @@
-# ShopSense Angular Frontend
+# Shop Frontend App
 
 
 ## Installation Guide
@@ -21,7 +21,7 @@ Before you begin, ensure that you have the following installed on your system:
 3. Run the following command to clone the GitHub repository:
 
 ```
-git clone https://github.com/mrhassankhan/shop-frontend.git
+git clone https://github.com/MrHassanKhan/shop-frontend.git
 ```
 
 ## Step 2: Install Node.js and npm
