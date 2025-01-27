@@ -20,7 +20,7 @@ export class ProductEditComponent implements OnInit {
   description: any;
   regularPrice: any;
   salePrice: any;
-  category: any;
+  categoryId: any;
   stockStatus: any;
   stockCount: any;
 
@@ -43,7 +43,7 @@ export class ProductEditComponent implements OnInit {
       this.description = p.description;
       this.regularPrice = p.regularPrice;
       this.salePrice = p.salePrice;
-      this.category = p.category;
+      this.categoryId = p.categoryId;
       this.stockStatus = p.stockStatus;
       this.stockCount = p.stockCount;
     });

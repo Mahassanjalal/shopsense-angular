@@ -49,8 +49,8 @@
                                     </div>
                                     <div class="col-12">
                                         <label for="inputProductCategory" class="form-label">Product Category</label>
-                                        <select class="form-select" id="inputProductCategory" name="category" ngModel>
-                                            <option *ngFor="let c of categories" value="{{c.id}}">{{c.title}}</option>
+                                        <select class="form-select" id="inputProductCategory" name="categoryId" ngModel>
+                                            <option *ngFor="let c of categories" [value]="c.id">{{c.title}}</option>
                                         </select>
                                     </div>
                                     <div class="col-12">

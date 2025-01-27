@@ -6,6 +6,7 @@ export interface Product {
     regularPrice: number;
     salePrice: number;
     category: string;
+    categoryId: number;
     stockStatus: string;
     stockCount: number;
     sellerId: number;

@@ -1,23 +1,12 @@
-import { Injectable } from '@angular/core';
-import { ActivatedRouteSnapshot, CanActivate, Router, RouterStateSnapshot, UrlTree } from '@angular/router';
-import { Observable } from 'rxjs';
+import { inject } from '@angular/core';
+import { Router } from '@angular/router';
 
-@Injectable({
-  providedIn: 'root'
-})
-export class AuthGuard implements CanActivate {
-
-  constructor(private router: Router) { }
-
-  canActivate(
-    route: ActivatedRouteSnapshot,
-    state: RouterStateSnapshot): Observable<boolean | UrlTree> | Promise<boolean | UrlTree> | boolean | UrlTree {
-
-    if (localStorage.getItem('seller-token') != null) {
-      return true;
-    }
-    this.router.navigate(['seller/auth']);
-    return false;
+export const AuthGuard = () => {
+  const router = inject(Router);
+  
+  if (localStorage.getItem('seller-token') != null) {
+    return true;
   }
-
-}
+  router.navigate(['seller/auth']);
+  return false;
+};

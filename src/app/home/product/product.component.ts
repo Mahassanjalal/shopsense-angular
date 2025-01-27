@@ -22,6 +22,7 @@ export class ProductComponent implements OnInit {
     regularPrice: 0,
     salePrice: 0,
     category: '',
+    categoryId: 0,
     stockStatus: '',
     stockCount: 0,
     sellerId: 0,
